@@ -637,5 +637,14 @@
     "accepted": 1142,
     "declined": 852,
     "other": 94
+  },
+  {
+    "month": "2026年10月",
+    "old_applied": 86893,
+    "new_applied": 1084,
+    "completed": 1973,
+    "accepted": 1170,
+    "declined": 688,
+    "other": 115
   }
 ]
