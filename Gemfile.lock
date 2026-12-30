@@ -1,9 +1,9 @@
 GEM
   remote: https://rubygems.org/
   specs:
-    csv (3.3.7)
+    csv (3.4.0)
     drb (2.2.3)
-    json (3.3.1)
+    json (3.3.2)
     minitest (6.1.0)
       drb (~> 2.0)
       prism (>= 1.5, < 3)
